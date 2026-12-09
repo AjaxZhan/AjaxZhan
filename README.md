@@ -1,34 +1,38 @@
 ## 👋 About Me
 
-I am a first-year Master's student in Computer Science at the Harbin Institute of Technology, Shenzhen, having previously completed my undergraduate studies at Sichuan University, China. My research interests include AI4SE, Agentic Coding, Self-evolving Agents, and Agentic Verification.
+I am an M.S. student in Computer Science at the Harbin Institute of Technology, Shenzhen (HITSZ), having previously completed my undergraduate studies at Sichuan University, China. My research interests include **AI4SE**, **Agentic Coding**, **Self-evolving Agents**, and **Agentic Verification**.
 
 ---
 
 ### 📊 GitHub Stats
 
-<div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-  
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="160" src="https://github-readme-stats-tawny-iota-29.vercel.app/api?username=ajaxzhan&theme=radical"/>
-  </a>
-  
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="160" src="https://github-readme-stats-tawny-iota-29.vercel.app/api/top-langs/?username=ajaxzhan&layout=compact&hide=Fluent,CSS,HTML,Less,SCSS,vue,Stylus,Jupyter%20Notebook"/>
-  </a>
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-tawny-iota-29.vercel.app/api?username=ajaxzhan&show_icons=true&count_private=true&hide_border=true&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-tawny-iota-29.vercel.app/api?username=ajaxzhan&show_icons=true&count_private=true&hide_border=true&theme=default" />
+    <img height="165" alt="GitHub Stats" src="https://github-readme-stats-tawny-iota-29.vercel.app/api?username=ajaxzhan&show_icons=true&count_private=true&hide_border=true&theme=default" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-tawny-iota-29.vercel.app/api/top-langs/?username=ajaxzhan&layout=compact&hide_border=true&theme=github_dark&hide=Fluent,CSS,HTML,Less,SCSS,vue,Stylus,Jupyter%20Notebook" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-tawny-iota-29.vercel.app/api/top-langs/?username=ajaxzhan&layout=compact&hide_border=true&theme=default&hide=Fluent,CSS,HTML,Less,SCSS,vue,Stylus,Jupyter%20Notebook" />
+    <img height="165" alt="Top Languages" src="https://github-readme-stats-tawny-iota-29.vercel.app/api/top-langs/?username=ajaxzhan&layout=compact&hide_border=true&theme=default&hide=Fluent,CSS,HTML,Less,SCSS,vue,Stylus,Jupyter%20Notebook" />
+  </picture>
+</p>
 
 ---
 
 ### 🔥 Activity Graph
 
-<img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=ajaxzhan&theme=github-compact&hide_border=true&area=true" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ajaxzhan&theme=github-dark&hide_border=true&area=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ajaxzhan&theme=github-light&hide_border=true&area=true" />
+    <img width="800" alt="Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ajaxzhan&theme=github-light&hide_border=true&area=true" />
+  </picture>
+</p>
 
 ---
 
-### 🌐 Find Me
+<!-- Future sections (Selected Projects / Publications / Find Me: Email, Google Scholar, Blog) can be added here -->
 
-[![GitHub](https://img.shields.io/badge/GitHub-grey?logo=github)](https://github.com/ajaxzhan)
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">  
-<em><b>Nice to meet you!</b></em>
+<p align="center"><em>Nice to meet you!</em></p>
